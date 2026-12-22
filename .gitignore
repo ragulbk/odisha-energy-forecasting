@@ -1,0 +1,10 @@
+data/
+data_synth/
+outputs/
+outputs_synth/
+*.parquet
+*.csv
+screenshots/
+.env
+__pycache__/
+outputs_schema.txt

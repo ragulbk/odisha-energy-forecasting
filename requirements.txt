@@ -1,0 +1,10 @@
+lightgbm
+pandas
+pyarrow
+numpy
+matplotlib
+reportlab
+streamlit
+requests
+fsspec
+aiohttp
